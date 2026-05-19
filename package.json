@@ -1,0 +1,11 @@
+{
+  "name": "mundial-2026-prode",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "cd backend && npm install && cd ../frontend && npm install && cd .. && node backend/db.js && node backend/data/matches_seed.js",
+    "dev": "cd backend && node index.js & cd frontend && npm run dev & wait",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && NODE_ENV=production node index.js"
+  }
+}
